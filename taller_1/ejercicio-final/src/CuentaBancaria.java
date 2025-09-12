@@ -1,0 +1,47 @@
+public class CuentaBancaria {
+    // Atributos
+    private String numeroCuenta;
+    private float saldo;
+    private String tipoCuenta;
+
+    // Constructor por defecto
+    public CuentaBancaria() {
+        this.numeroCuenta = "0000000000";
+        this.saldo = 0.0f;
+        this.tipoCuenta = "Ahorros";
+    }
+
+    // Constructor con dos parámetros
+    public CuentaBancaria(String numeroCuenta, String tipoCuenta) {
+        this.numeroCuenta = numeroCuenta;
+        this.tipoCuenta = tipoCuenta;
+    }
+
+    //comstructor sobrecargado con tres parametros
+    public CuentaBancaria(String numeroCuenta, float saldo, String tipoCuenta) {
+        this.numeroCuenta = numeroCuenta;
+        this.saldo = saldo;
+        this.tipoCuenta = tipoCuenta;
+    }
+
+    // Métodos getters y setters
+    public String getNumeroCuenta() {
+        return numeroCuenta;
+    }
+    public void setNumeroCuenta(String numeroCuenta) {
+        this.numeroCuenta = numeroCuenta;
+    }
+    public float getSaldo() {
+        return saldo;
+    }
+    public void setSaldo(float saldo) {
+        this.saldo = saldo;
+    }
+    public String getTipoCuenta() {
+        return tipoCuenta;
+    }
+    public void setTipoCuenta(String tipoCuenta) {
+        this.tipoCuenta = tipoCuenta;
+    }
+    
+}
