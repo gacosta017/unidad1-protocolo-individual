@@ -41,11 +41,12 @@ public class Libro {
     public void setNumeroPaginas(int numeroPaginas) {
         this.numeroPaginas = numeroPaginas;
     }
+    
+    @Override
 
-    //metodo mostrarInfo
-    public void mostrarDetalles() {
-        System.out.println("Título: " + titulo +
-                           ", Autor: " + autor +
-                           ", Páginas: " + numeroPaginas);
+    //metodo toString() para mostrar informacion del libro
+
+    public String toString() {
+        return "Titulo: " + titulo + ", Autor: " + autor + ", Numero de paginas: " + numeroPaginas;
     }
 }

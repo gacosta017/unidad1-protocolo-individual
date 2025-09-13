@@ -1,48 +1,69 @@
-public class main {
+//importacion de clase para entrada de datos
+import java.util.Scanner;
+
+
+public class Main {
     //metodo main
     public static void main(String[] args) {
-        //crear objeto de la clase Estudiante usando el constructor por defecto
-        Estudiante estudiante1 = new Estudiante();
-        System.out.println("Estudiante 1:");
-        System.out.println("Nombre: " + estudiante1.getNombre());
-        System.out.println("Edad: " + estudiante1.getEdad());
-        System.out.println("Curso: " + estudiante1.getCurso());
-        System.out.println();
 
-        //crear objeto de la clase Estudiante usando el constructor con dos parametros
-        Estudiante estudiante2 = new Estudiante("Juan", 20);
-        System.out.println("Estudiante 2:");
-        System.out.println("Nombre: " + estudiante2.getNombre());
-        System.out.println("Edad: " + estudiante2.getEdad());
-        System.out.println("Curso: " + estudiante2.getCurso());
-        System.out.println();
+        //crear objeto Scanner para entrada de datos
+        Scanner sc = new Scanner(System.in);
 
-        //crear objeto de la clase Estudiante usando el constructor con tres parametros
-        Estudiante estudiante3 = new Estudiante("Maria", 22, "Matematicas");
-        System.out.println("Estudiante 3:");
-        System.out.println("Nombre: " + estudiante3.getNombre());
-        System.out.println("Edad: " + estudiante3.getEdad());
-        System.out.println("Curso: " + estudiante3.getCurso());
-        System.out.println();
+        //crear objeto Libro 
+        Libro libro1 = new Libro(); // constructor por defecto
+        Libro libro2 = new Libro("1984", "George Orwell", 328); // constructor con parametros
+    
+        //pedir datos del libro1 al usuario
+        System.out.println("Ingrese el titulo del libro:"); 
+        libro1.setTitulo(sc.nextLine());
+        System.out.println("Ingrese el autor del libro:"); 
+        libro1.setAutor(sc.nextLine());
+        System.out.println("Ingrese el numero de paginas del libro:");
+        libro1.setNumeroPaginas(sc.nextInt());
+        sc.close();
 
-        //crear objeto de la clase CuentaBancaria usando el constructor por defecto
-        CuentaBancaria cuenta1 = new CuentaBancaria();
-        System.out.println("Cuenta Bancaria 1:");
-        System.out.println("Numero de Cuenta: " + cuenta1.getNumeroCuenta());
-        System.out.println("Saldo: " + cuenta1.getSaldo());
-        System.out.println("Tipo de Cuenta: " + cuenta1.getTipoCuenta());
-        System.out.println();
+        //mostrar informacion de los libros usando toString()
+        System.out.println("Detalles del libro 1:");
+        System.out.println(libro1.toString());
+        System.out.println("Detalles del libro 2:");
+        System.out.println(libro2.toString());
 
-        //crear objeto de la clase CuentaBancaria usando el constructor con dos parametros
-        CuentaBancaria cuenta2 = new CuentaBancaria("1234567890", "Corriente");
-        System.out.println("Cuenta Bancaria 2:");
-        System.out.println("Numero de Cuenta: " + cuenta2.getNumeroCuenta());
-        System.out.println("Saldo: " + cuenta2.getSaldo());
-        System.out.println("Tipo de Cuenta: " + cuenta2.getTipoCuenta());
-        System.out.println();
+        //crear objeto CuentaBancaria
+        CuentaBancaria cuenta1 = new CuentaBancaria(); // constructor por defecto
+        CuentaBancaria cuenta2 = new CuentaBancaria("NC123456", "Ahorros"); // constructor con dos parametros
+        CuentaBancaria cuenta3 = new CuentaBancaria("NC654321", 1500.85f, "Corriente"); // constructor sobrecargado, tres parametros
+        
+        //ingresar saldo cuenta2 por consola 
+        System.out.println("Ingrese el saldo inicial para la cuenta 2:");
+        cuenta2.setSaldo(sc.nextFloat());
+        sc.nextLine(); 
 
-        //crear objeto de la clase CuentaBancaria usando el constructor con tres parametros
-        CuentaBancaria cuenta3 = new CuentaBancaria("0987654321", 1500.75f, "Ahorros");
-        System.out.println("Cuenta Bancaria 3:");  
+        //ingresar datos de cuenta1
+        System.out.println("Ingrese el numero de cuenta:");
+        cuenta1.setNumeroCuenta(sc.nextLine());
+        System.out.println("Ingrese el nombre del titular:");
+        cuenta1.setNombreTitular(sc.nextLine());
+        System.out.println("Ingrese el saldo inicial:");
+        cuenta1.setSaldo(sc.nextDouble());
+        sc.close();
+
+        //mostrar informacion de las cuentas bancarias usando toString()
+        System.out.println("Detalles de la cuenta 1:"); 
+        System.out.println(cuenta1.toString());
+        System.out.println("Detalles de la cuenta 2:"); 
+        System.out.println(cuenta2.toString());
+        System.out.println("Detalles de la cuenta 3:"); 
+        System.out.println(cuenta3.toString());
+
+        //crear objeto Estudiante
+        Estudiante estudiante1 = new Estudiante("Alicia", 25); // constructor con parametro
+        Estudiante estudiante2 = new Estudiante("Gerson", 38, "POO"); // constructor con todos los parametros usando this()
+
+        //mostrar informacion de los estudiantes usando metodos get
+        System.out.println("Detalles del estudiante 1:");
+        System.out.println("Nombre: " + estudiante1.getNombre() + ", Edad: " + estudiante1.getEdad() + ", Curso: " + estudiante1.getCurso());
+
+        //mostrar informacion del estudiante2 usando toString()
+        System.out.println("Detalles del estudiante 2:");
     } 
 }

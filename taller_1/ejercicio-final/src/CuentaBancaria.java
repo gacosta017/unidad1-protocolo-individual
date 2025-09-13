@@ -43,5 +43,11 @@ public class CuentaBancaria {
     public void setTipoCuenta(String tipoCuenta) {
         this.tipoCuenta = tipoCuenta;
     }
+
+    @Override
+    // Método toString para mostrar información de la cuenta bancaria
+    public String toString() {
+        return "Número de Cuenta: " + numeroCuenta + ", Saldo: " + saldo + ", Tipo de Cuenta: " + tipoCuenta;
+    }
     
 }

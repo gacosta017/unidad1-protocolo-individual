@@ -19,7 +19,7 @@ public class Estudiante {
     
     //constructor con todos los parametros usando this() para llamar al constructor anterior
     public Estudiante(String nombre, int edad, String curso) {
-        this(nombre, edad);
+        this(nombre, edad); // Llama al constructor con nombre y edad
         this.curso = curso;
     }
 
@@ -41,6 +41,12 @@ public class Estudiante {
     }
     public void setCurso(String curso) {
         this.curso = curso;
+    }
+
+    @Override
+    //metodo toString() para mostrar informacion del estudiante
+    public String toString() {
+        return "Nombre: " + nombre + ", Edad: " + edad + ", Curso: " + curso;
     }
     
 }
