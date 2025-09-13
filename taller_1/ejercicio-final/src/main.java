@@ -20,9 +20,10 @@ public class Main {
         libro1.setAutor(sc.nextLine());
         System.out.println("Ingrese el numero de paginas del libro:");
         libro1.setNumeroPaginas(sc.nextInt());
-        sc.close();
+        
 
         //mostrar informacion de los libros usando toString()
+        System.out.println("********* Clases Libro *********");
         System.out.println("Detalles del libro 1:");
         System.out.println(libro1.toString());
         System.out.println("Detalles del libro 2:");
@@ -31,21 +32,18 @@ public class Main {
         //crear objeto CuentaBancaria
         CuentaBancaria cuenta1 = new CuentaBancaria(); // constructor por defecto
         CuentaBancaria cuenta2 = new CuentaBancaria("NC123456", "Ahorros"); // constructor con dos parametros
-        CuentaBancaria cuenta3 = new CuentaBancaria("NC654321", 1500.85f, "Corriente"); // constructor sobrecargado, tres parametros
-        
+        CuentaBancaria cuenta3 = new CuentaBancaria("NC654321", 1500.75, "Corriente"); // constructor con tres parametros usando constructor sobrecargado        
         //ingresar saldo cuenta2 por consola 
         System.out.println("Ingrese el saldo inicial para la cuenta 2:");
-        cuenta2.setSaldo(sc.nextFloat());
-        sc.nextLine(); 
+        cuenta2.setSaldo(sc.nextDouble());
 
-        //ingresar datos de cuenta1
-        System.out.println("Ingrese el numero de cuenta:");
-        cuenta1.setNumeroCuenta(sc.nextLine());
-        System.out.println("Ingrese el nombre del titular:");
-        cuenta1.setNombreTitular(sc.nextLine());
-        System.out.println("Ingrese el saldo inicial:");
+        //ingresar datos cuenta1 por consola
+        System.out.println("Ingrese el numero de cuenta para la cuenta 1:");
+        cuenta1.setNumeroCuenta(sc.next());
+        System.out.println("Ingrese el tipo de cuenta para la cuenta 1:");
+        cuenta1.setTipoCuenta(sc.next());
+        System.out.println("Ingrese el saldo para la cuenta 1:");
         cuenta1.setSaldo(sc.nextDouble());
-        sc.close();
 
         //mostrar informacion de las cuentas bancarias usando toString()
         System.out.println("Detalles de la cuenta 1:"); 
@@ -65,5 +63,8 @@ public class Main {
 
         //mostrar informacion del estudiante2 usando toString()
         System.out.println("Detalles del estudiante 2:");
+        System.out.println("Nombre: " + estudiante2.getNombre() + ", Edad: " + estudiante2.getEdad() + ", Curso: " + estudiante2.getCurso());   
+   
+        sc.close();
     } 
 }

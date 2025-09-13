@@ -1,7 +1,7 @@
 public class CuentaBancaria {
     // Atributos
     private String numeroCuenta;
-    private float saldo;
+    private double saldo;
     private String tipoCuenta;
 
     // Constructor por defecto
@@ -18,7 +18,7 @@ public class CuentaBancaria {
     }
 
     //comstructor sobrecargado con tres parametros
-    public CuentaBancaria(String numeroCuenta, float saldo, String tipoCuenta) {
+    public CuentaBancaria(String numeroCuenta, double saldo, String tipoCuenta) {
         this.numeroCuenta = numeroCuenta;
         this.saldo = saldo;
         this.tipoCuenta = tipoCuenta;
@@ -31,10 +31,10 @@ public class CuentaBancaria {
     public void setNumeroCuenta(String numeroCuenta) {
         this.numeroCuenta = numeroCuenta;
     }
-    public float getSaldo() {
+    public double getSaldo() {
         return saldo;
     }
-    public void setSaldo(float saldo) {
+    public void setSaldo(double saldo) {
         this.saldo = saldo;
     }
     public String getTipoCuenta() {
