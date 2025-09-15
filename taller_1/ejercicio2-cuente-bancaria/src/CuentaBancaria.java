@@ -7,7 +7,7 @@ public class CuentaBancaria {
     // Constructor por defecto
     public CuentaBancaria() {
         this.numeroCuenta = "0000000000";
-        this.saldo = 0.0f;
+        this.saldo = 0.0;
         this.tipoCuenta = "Ahorros";
     }
 
