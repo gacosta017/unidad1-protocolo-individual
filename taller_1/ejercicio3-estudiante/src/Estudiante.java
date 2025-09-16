@@ -23,30 +23,26 @@ public class Estudiante {
         this.curso = curso;
     }
 
-    //metodos get y set
-    public String getNombre() {
-        return nombre;
-    }
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-    public int getEdad() {
-        return edad;
-    }
-    public void setEdad(int edad) {
-        this.edad = edad;
-    }
-    public String getCurso() {
-        return curso;
-    }
-    public void setCurso(String curso) {
-        this.curso = curso;
-    }
-
-    @Override
-    //metodo toString() para mostrar informacion del estudiante
-    public String toString() {
-        return "Nombre: " + nombre + ", Edad: " + edad + ", Curso: " + curso;
+    //metodo para mostrar informacion del estudiante
+    public void mostrarDetalles (){
+        System.out.println("Nombre: " + nombre + ", Edad: " + edad + ", Curso: " + curso);
     }
     
+    //Metodo principal para probar clase
+    public static void main(String[] args) {
+
+        //Objeto creado por constructor por defecto, sin parametros
+        Estudiante estudiante1 = new Estudiante();
+
+        //Creacion de objeto Constructor con dos parametros
+        Estudiante estudiante2 = new Estudiante("Ana", 20);
+
+        //Creacion de objeto con constructor con todos los parametros usando this() para llamar al constructor anterior
+        Estudiante Estudiante3 = new Estudiante("Luis", 22, "Programación Orientada a Objetos");
+
+        estudiante1.mostrarDetalles();
+        estudiante2.mostrarDetalles();
+        Estudiante3.mostrarDetalles();
+    }
+
 }
