@@ -8,7 +8,7 @@ public class CuentaBancaria {
     public CuentaBancaria() {
         this.numeroCuenta = "0000000000";
         this.saldo = 0.0;
-        this.tipoCuenta = "Ahorros";
+        this.tipoCuenta = "No tipo";
     }
 
     // Constructor con dos parámetros
@@ -23,25 +23,6 @@ public class CuentaBancaria {
         this.saldo = saldo;
         this.tipoCuenta = tipoCuenta;
     }
-
-    // Métodos getters y setters
-    public String getNumeroCuenta() {
-        return numeroCuenta;
-    }
-    public void setNumeroCuenta(String numeroCuenta) {
-        this.numeroCuenta = numeroCuenta;
-    }
-    public double getSaldo() {
-        return saldo;
-    }
-    public void setSaldo(double saldo) {
-        this.saldo = saldo;
-    }
-    public String getTipoCuenta() {
-        return tipoCuenta;
-    }
-    public void setTipoCuenta(String tipoCuenta) {
-        this.tipoCuenta = tipoCuenta;
-    }
+    //clase principal para 
     
 }

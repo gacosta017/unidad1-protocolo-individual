@@ -12,4 +12,13 @@ public class Producto {
     public void mostrarProducto() {
         System.out.println("Nombre: " + nombre + ", Precio: $" + precio);
     }
+
+    public class Main {
+        public static void main(String[] args) {
+            // Crear instancia de Producto
+            Producto producto = new Producto("Laptop", 999.99);
+            // Mostrar detalles del producto
+            producto.mostrarProducto();
+        }
+    }
 }
