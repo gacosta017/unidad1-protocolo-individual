@@ -19,4 +19,20 @@ public class Estudiante {
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
     }
+
+    //Metodo principal para probar clase
+
+    public static void main(String[] args) {
+        // Crear estudiante usando el constructor con parámetros
+        Estudiante estidiante1 = new Estudiante("Ana", 20);
+        System.out.println("Estudiante creado con parámetros:");
+        estidiante1.imprimirDetalles();
+
+        System.out.println("--------------*********--------------");
+
+        // Crear estudiante usando el constructor por defecto
+        Estudiante estudiante2 = new Estudiante();
+        System.out.println("Estudiante creado con constructor por defecto:");
+        estudiante2.imprimirDetalles();
+    }
 }
