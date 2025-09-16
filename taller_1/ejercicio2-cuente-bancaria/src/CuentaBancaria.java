@@ -23,6 +23,33 @@ public class CuentaBancaria {
         this.saldo = saldo;
         this.tipoCuenta = tipoCuenta;
     }
-    //clase principal para 
-    
+    // Metodo mostrar detalles de la cuenta
+        public void mostrarDetalles() {
+        System.out.println("\nCuenta: " + numeroCuenta + "\nTipo: " + tipoCuenta + "\nSaldo: $" + saldo);
+    }
+
+    //clase principal para prueba de clase
+    public static void main(String[] args) {
+        //Creacion de objeto sin parametros
+        CuentaBancaria cuenta1 = new CuentaBancaria();
+        System.out.println("\nCuenta 1");
+
+        cuenta1.mostrarDetalles();
+
+        //creacion de objetos con dos parametros
+
+        CuentaBancaria cuenta2 = new CuentaBancaria("NC012345678", "Ahorros");
+        System.out.println("\nCuenta 2");
+        cuenta2.mostrarDetalles();
+
+
+        //creacion de onjeto con tres parametros, contructor sobrecargado
+        CuentaBancaria cuenta3 = new CuentaBancaria("NC6541230",2536.5, "Credito");
+        System.out.println("\nCuenta 3");
+        cuenta3.mostrarDetalles();
+        
+    }
+
 }
+
+
